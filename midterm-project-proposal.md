@@ -1,1 +1,1 @@
-[midterm project proposal](midterm project proposals)
+[https://docs.google.com/document/d/12g1NDhHEs1jr2sBc4E28h_jdZ5e9pjp2r3lHO9l_GYI/edit?usp=sharing](midterm project proposal)[midterm project proposal](midterm project proposals)
